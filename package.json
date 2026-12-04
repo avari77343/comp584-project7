@@ -1,0 +1,11 @@
+{
+  "name": "project7-advent-of-code-2020",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Node.js solutions for Advent of Code 2020 Days 1-10",
+  "scripts": {
+    "test": "node test.js",
+    "day": "node run.js"
+  },
+  "engines": { "node": ">=18" }
+}
