@@ -122,3 +122,5 @@ The source files include inline links to relevant references, including:
 ## Attribution
 
 Challenges by Eric Wastl: [Advent of Code 2020](https://adventofcode.com/2020). This repository contains original solution implementations and explanatory comments; it does not reproduce the challenge statements.
+
+https://avari77343.github.io/comp584-project7/
